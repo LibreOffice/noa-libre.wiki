@@ -1,0 +1,10 @@
+Markus Krüger was as kind as to explain by mail:
+
+[to set the path to libnativeview.so/nativeview.dll as of NOA 2.2] try using this:
+<pre>
+System.setProperty(IOfficeApplication.NOA_NATIVE_LIB_PATH,"/your/lib/folder");
+</pre>
+As an alternative you can set it when Starting your app with the java comman 
+<pre>
+-Dnoa.native.lib.path=/your/lib/folder
+</pre>
