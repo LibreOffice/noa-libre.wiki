@@ -1,0 +1,10 @@
+Source: This was also discussed somewhere in the forum
+
+<pre>
+ITextDocument textDocument = (ITextDocument) document;
+IPageCursor pageCursor = textDocument.getViewCursorService().getViewCursor().getPageCursor();
+//get the page nr: 
+short currentPage=pageCursor.getPage();
+// jump to first page
+pageCursor.jumpToFirstPage(); 
+</pre>
