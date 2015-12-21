@@ -1,4 +1,4 @@
-Welcome to the noa-libre wiki!
+= Welcome to the noa-libre wiki! =
 
  NOA-libre is a object-oriented Java wrapper around the LibreOffice/OpenOffice.org API (middleware) which is called UNO.
 
@@ -18,12 +18,31 @@ Welcome to the noa-libre wiki!
 
 Find out [[where]] OpenOffice is installed
 
-Specify OpenOffice [[args| start arguments]] (important)
+== Intermediate writer topics ==
 
-== Advanced topics ==
-[[Layout_elements| Show and hide menu bars]] and other GUI elements
+Specify OpenOffice [[args| start arguments]] 
+
+Setting the [[library_path| native library path]] (libnativeview.so/nativeview.dll) of NOA 2.2 to something different than "lib"
 
 [[Quit| Prevent quitting]] openoffice
+
+[[Layout_elements| Show and hide menu bars]] and other GUI elements
+
+
+== Calc and presenter ==
+
+Have [[Spreadsheet_borders| borders]] in spread sheets
+
+Have [[Spreadsheet_additional_sheets| additional sheets]] in spread sheets
+
+[[Find_text_in_spread_sheets| Find text in spread sheets]]
+
+[[advanced_spreadsheet| Advanced spread sheets methods]]
+
+[[export_jpeg| Export]] every slide of a presentation ... as JPEG
+
+
+== Advanced writer topics ==
 
 [[Print_preview| Show print preview]]
 
@@ -45,37 +64,26 @@ Open a writer document [[Read_only| read only]]
 
 [[Change_attributes_between_two_occurences| Change the font attributes]]  between two different search occurences
 
-Have [[Spreadsheet_borders| borders]] in spread sheets
-
-Have [[Spreadsheet_additional_sheets| additional sheets]] in spread sheets
-
-[[Find_text_in_spread_sheets| Find text in spread sheets]]
-
 Adding [[Hyperlinks]] in text tables
 
 [[Reroute_keys| Reroute some key events]] to the java application embedding the openoffice frame
 
 [[Add_toolbar| Add a toolbar icon]] to openoffice
 
-[[export_jpeg| Export]] every slide of a presentation ... as JPEG
-
-Setting the [[library_path| native library path]] (libnativeview.so/nativeview.dll) of NOA 2.2 to something different than "lib"
 
 Make hidden document [[show_hidden| visible]]
 
 Get OpenOffice.org [[get_setup_info| Setup information]] such as version or locale
 
-[[create_placeholders| Create]] a placholders and insert it into the text document
+[[create_placeholders| Create]] a placeholder and insert it into the text document
 
-[[replace_placeholders| Replacing]] placholders
+[[replace_placeholders| Replacing]] placeholders
 
 [[change_variable| Change]] the value of a variable
 
 [[change_formfieldvalue| Change]] the value of a form text field
 
 [[convert_images_link_to_embed| Convert]] linked images (text graphic objects) into embedded ones
-
-[[advanced_spreadsheet| Advanced spread sheets methods]]
 
 Embed open office in an [[applet| applet]]
 
