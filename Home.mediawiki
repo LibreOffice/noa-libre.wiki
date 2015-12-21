@@ -1,0 +1,100 @@
+Welcome to the noa-libre wiki!
+
+ NOA-libre is a object-oriented Java wrapper around the LibreOffice/OpenOffice.org API (middleware) which is called UNO.
+
+== Getting started with NOA ==
+
+[[Hello World in SWT/JFace]] How to embed OpenOffice.org Writer in a SWT application
+
+[[Hello World in SWING]] How to embed OpenOffice.org Writer in a SWING application
+
+[[Spreadsheet]] A snippet how to use NOA with OpenOffice.org Calc
+
+[[Spreadsheet+Swing]] complete sourece how to place a spreadsheet in a SWING application
+
+[[Search_Replace| Search and replace test]] within a writer document
+
+[[Change_Font| Change the font]] of a paragraph
+
+Find out [[where]] OpenOffice is installed
+
+Specify OpenOffice [[args| start arguments]] (important)
+
+== Advanced topics ==
+[[Layout_elements| Show and hide menu bars]] and other GUI elements
+
+[[Quit| Prevent quitting]] openoffice
+
+[[Print_preview| Show print preview]]
+
+[[Zooming| Zooming]] text documents
+
+[[Selecting_printers| To select a printer]] or change the number of copies you can use a bit of UNO
+
+[[Appending_documents| Appending writer documents]] after one another
+
+[[Search_and_change_font_attributes| Search for a string and change it's font attributes]] 
+
+[[Substitute_Openoffice_save| Substitute OpenOffice's save routine]] with a custom defined one
+
+[[Delete_paragraphs| Delete paragraphs]] except the ones with tables
+
+[[Get_current_page| Get current page]] and jump to other pages
+
+Open a writer document [[Read_only| read only]]
+
+[[Change_attributes_between_two_occurences| Change the font attributes]]  between two different search occurences
+
+Have [[Spreadsheet_borders| borders]] in spread sheets
+
+Have [[Spreadsheet_additional_sheets| additional sheets]] in spread sheets
+
+[[Find_text_in_spread_sheets| Find text in spread sheets]]
+
+Adding [[Hyperlinks]] in text tables
+
+[[Reroute_keys| Reroute some key events]] to the java application embedding the openoffice frame
+
+[[Add_toolbar| Add a toolbar icon]] to openoffice
+
+[[export_jpeg| Export]] every slide of a presentation ... as JPEG
+
+Setting the [[library_path| native library path]] (libnativeview.so/nativeview.dll) of NOA 2.2 to something different than "lib"
+
+Make hidden document [[show_hidden| visible]]
+
+Get OpenOffice.org [[get_setup_info| Setup information]] such as version or locale
+
+[[create_placeholders| Create]] a placholders and insert it into the text document
+
+[[replace_placeholders| Replacing]] placholders
+
+[[change_variable| Change]] the value of a variable
+
+[[change_formfieldvalue| Change]] the value of a form text field
+
+[[convert_images_link_to_embed| Convert]] linked images (text graphic objects) into embedded ones
+
+[[advanced_spreadsheet| Advanced spread sheets methods]]
+
+Embed open office in an [[applet| applet]]
+
+== Applications using NOA ==
+
+* [http://www.sourceforge.net/projects/gnuaccounting/ gnuaccounting]
+* [http://www.thera-pi.org/ Thera-Pi]
+* [http://openyabs.org/ YaBS] initiated [http://code.google.com/p/noa-libre/ NOA-Libre]  
+* [http://fakturama.sebulli.com/ Fakturama]
+
+* [http://www.elexis.ch/ Elexis]
+* [http://sourceforge.net/projects/tuba/ TuBa]
+* [http://ubion.ion.ag/loesungen/001reportcenter/ ubion.ORS Report Center]
+* [http://ubion.ion.ag/loesungen/002datacenter/ ubion.ORS Data Center]
+* [http://ubion.ion.ag/loesungen/003officeintegrationeditor/ NOA4e (NOA for eclipse)]
+
+== Alternatives ==
+
+* of course you can use UNO directly http://api.libreoffice.org/
+* http://www.jopendocument.org/ might help you parse/display/generate/convert LibreOffice files without a LibreOffice installation
+
+
