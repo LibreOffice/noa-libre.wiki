@@ -1,0 +1,20 @@
+Source: http://ubion.ion.ag/mainForumFolder/noa_forum/0090/
+
+<pre>
+IOfficeApplication application = OfficeApplicationRuntime.getApplication(hashMap);
+application.activate();
+String docPath = "D:\\PFAD\\";
+String docName = "NAME";
+String docExt = "ppt";
+String doc = docPath+docName+"."+docExt;
+IDocument document = application.getDocumentService().loadDocument(doc, DocumentDescriptor.DEFAULT);
+IPresentationDocument presentationDocument = (IPresentationDocument)document;
+IPageService pageService = presentationDocument.getPageService();
+int numPages = pageService.getPageCount();
+for(int i = 0; i < numPages; i++) {
+pageService.goToPage(i);
+String exportPath = docPath+docName+"_Seite_"+(i+1)+"."+JPEGFilter.FILTER.getFileExtension(document);
+document.getPersistenceService().export(exportPath, JPEGFilter.FILTER);
+}
+application.deactivate(); 
+</pre>
