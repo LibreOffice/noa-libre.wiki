@@ -1,4 +1,3 @@
-[[Category:Snippetsuggestion]]
 This is a windows example of a small SWT application done in eclipse which embeds OpenOffice.org Writer
 
 # download and install [http://www.openoffice.org OpenOffice.org]
