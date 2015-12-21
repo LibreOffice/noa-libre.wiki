@@ -1,0 +1,18 @@
+Source: http://ubion.ion.ag/mainForumFolder/noa_forum/0067 
+
+Changes done by [[User:Jstaerk|Jstaerk]] 12:20, 25 November 2007 (CET): added [], [i] and try...catch 
+<pre>
+   try {
+
+          ITextDocument textDocument = (ITextDocument)document;
+          IParagraph paragraphs[] = textDocument.getTextService().getText().getTextContentEnumeration().getParagraphs();
+          for(int i = 0; i < paragraphs.length; i++) {
+               XTextContent textContent = paragraphs[i].getXTextContent();
+               XTextTable xTextTable = (XTextTable)UnoRuntime.queryInterface(XTextTable.class, textContent);
+               if(xTextTable == null) /*contains no table*/ textContent.dispose();
+          }
+       } catch (TextException e1) {
+            // TODO Auto-generated catch block
+            e1.printStackTrace();
+       } 
+</pre>
