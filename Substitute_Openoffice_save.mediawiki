@@ -1,0 +1,10 @@
+Source: http://ubion.ion.ag/mainForumFolder/noa_forum/0074
+
+<pre>
+frame.addDispatchDelegate(GlobalCommands.SAVE, new IDispatchDelegate() {
+public void dispatch(Object arg0) {
+     //your save routine
+}
+});
+frame.updateDispatches();
+</pre>
