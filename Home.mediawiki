@@ -87,7 +87,7 @@ Get OpenOffice.org [[get_setup_info| Setup information]] such as version or loca
 
 Embed open office in an [[applet| applet]]
 
-== Applications using NOA ==
+= Applications using NOA =
 
 * [http://www.sourceforge.net/projects/gnuaccounting/ gnuaccounting]
 * [http://www.thera-pi.org/ Thera-Pi]
@@ -100,9 +100,9 @@ Embed open office in an [[applet| applet]]
 * [http://ubion.ion.ag/loesungen/002datacenter/ ubion.ORS Data Center]
 * [http://ubion.ion.ag/loesungen/003officeintegrationeditor/ NOA4e (NOA for eclipse)]
 
-== Alternatives ==
+= Alternatives =
 
 * of course you can use UNO directly http://api.libreoffice.org/
 * http://www.jopendocument.org/ might help you parse/display/generate/convert LibreOffice files without a LibreOffice installation
-
+* "[http://www.webodf.org/ WebODF] is a JavaScript library that makes it easy to add Open Document Format (ODF) support to your website and to your mobile or desktop application"
 
