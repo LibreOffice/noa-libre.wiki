@@ -89,7 +89,7 @@ Embed open office in an [[applet| applet]]
 
 = Applications using NOA =
 
-* [http://www.sourceforge.net/projects/gnuaccounting/ gnuaccounting]
+* [http://www.gnuaccounting.org/ gnuaccounting]
 * [http://www.thera-pi.org/ Thera-Pi]
 * [http://openyabs.org/ YaBS] initiated [http://code.google.com/p/noa-libre/ NOA-Libre]  
 * [http://fakturama.sebulli.com/ Fakturama]
