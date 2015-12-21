@@ -1,0 +1,35 @@
+Source: Markus Krüger (NOA developer)
+
+The following code shows how to change the value of OpenOffice.org variables added via 'Insert -> Field -> Others... -> Variables-> Set variable (Text)':
+
+<pre>
+  ...
+  ITextDocument textDocument = ...;
+  ITextFieldService textFieldService = textDocument.getTextFieldService();
+  ITextField[] variables = textFieldService.getVariableFields("");
+  for (int i = 0; i < variables.length; i++) {
+    XPropertySet xPropertySetField = (XPropertySet) UnoRuntime.queryInterface(XPropertySet.class, variables[i].getXTextContent());
+    xPropertySetField.setPropertyValue("Content", "New text for " + xPropertySetField.getPropertyValue("VariableName")
+                + " where old text was "
+                + xPropertySetField.getPropertyValue("CurrentPresentation"));
+  }
+  textDocument.getTextFieldService().refresh();
+</pre>
+
+It is important to know, that the array of placeholders is not in any order, so you have to check the property "VariableName" for the variable you want to replace.
+
+Another option is to exclicitly only get fields for a specific variable name like this:
+
+<pre>
+  ...
+  ITextDocument textDocument = ...;
+  ITextFieldService textFieldService = textDocument.getTextFieldService();
+  ITextField[] variables = textFieldService.getVariableTextFieldMaster("myVariableName").getVariableTextFields();
+  for (int i = 0; i < variables.length; i++) {
+    XPropertySet xPropertySetField = (XPropertySet) UnoRuntime.queryInterface(XPropertySet.class, variables[i].getXTextContent());
+    xPropertySetField.setPropertyValue("Content", "New text for " + xPropertySetField.getPropertyValue("VariableName")
+                + " where old text was "
+                + xPropertySetField.getPropertyValue("CurrentPresentation"));
+  }
+  textDocument.getTextFieldService().refresh();
+</pre>
