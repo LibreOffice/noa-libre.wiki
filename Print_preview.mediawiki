@@ -1,0 +1,10 @@
+Since NOA 2.0.9 you can show the print preview using the officeframe's showPreview method
+
+<pre>
+		try {
+			officeFrame.showPreview();
+		} catch (NOAException e) {
+			e.printStackTrace();
+		}					
+
+</pre>
