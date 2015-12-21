@@ -1,0 +1,8 @@
+Source: http://ubion.ion.ag/mainForumFolder/noa_forum/0158
+
+<pre>
+IDocumentService documentService = officeAplication.getDocumentService();
+DocumentDescriptor descriptor = DocumentDescriptor.DEFAULT;
+descriptor.setReadOnly(true);
+documentService.loadDocument("p:/mydoc.odt", descriptor); 
+</pre>
