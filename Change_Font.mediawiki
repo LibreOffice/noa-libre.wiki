@@ -1,0 +1,15 @@
+Source: http://ubion.ion.ag/mainForumFolder/noa_forum/0099/
+
+You should know snippet9:
+<pre>
+/*snippet9*/
+paragraphPropoerties3.getCharacterProperties().setFontSize(10);
+paragraphPropoerties3.getCharacterProperties().setFontUnderline(true); paragraphPropoerties3.getCharacterProperties().setFontColor(300);
+/**/ 
+</pre>
+
+Just in case you have asked yourself how to change the font family, it works like this:
+
+<pre>
+paragraphPropoerties3.getCharacterProperties().getXPropertySet().setPropertyValue("CharFontName","Arial";);
+</pre>
