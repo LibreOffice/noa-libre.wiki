@@ -105,4 +105,5 @@ Embed open office in an [[applet| applet]]
 * of course you can use UNO directly http://api.libreoffice.org/
 * http://www.jopendocument.org/ might help you parse/display/generate/convert LibreOffice files without a LibreOffice installation
 * "[http://www.webodf.org/ WebODF] is a JavaScript library that makes it easy to add Open Document Format (ODF) support to your website and to your mobile or desktop application"
+*  Apparently there is a second website integration called [http://www.golem.de/news/cloud-office-libreoffice-online-wird-in-owncloud-integriert-1512-118023.html LibreOffice Online] /  Collabora Online Development Edition ("Code")
 
