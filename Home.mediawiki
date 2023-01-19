@@ -91,14 +91,9 @@ Embed open office in an [[applet| applet]]
 
 * [http://www.gnuaccounting.org/ gnuaccounting]
 * [http://www.thera-pi.org/ Thera-Pi]
-* [http://openyabs.org/ YaBS] initiated [http://code.google.com/p/noa-libre/ NOA-Libre]  
 * [http://fakturama.sebulli.com/ Fakturama]
-
 * [http://www.elexis.ch/ Elexis]
 * [http://sourceforge.net/projects/tuba/ TuBa]
-* [http://ubion.ion.ag/loesungen/001reportcenter/ ubion.ORS Report Center]
-* [http://ubion.ion.ag/loesungen/002datacenter/ ubion.ORS Data Center]
-* [http://ubion.ion.ag/loesungen/003officeintegrationeditor/ NOA4e (NOA for eclipse)]
 
 = Alternatives =
 
