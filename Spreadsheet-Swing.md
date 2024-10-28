@@ -1,5 +1,5 @@
 According to Markus on http://ubion.ion.ag/mainForumFolder/noa_forum/0199?b_start:int=0#0016, this source will create a OpenOffice.org Calc window in a SWING frame
-<pre>
+```java
 import java.awt.Container;
 import java.awt.Dimension;
 import java.awt.GridBagConstraints;
@@ -269,4 +269,4 @@ public class SimpleApp extends JFrame {
     new SimpleApp();
   }
 }
-</pre>
+```
